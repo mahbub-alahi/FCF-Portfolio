@@ -39,4 +39,4 @@ I own the project and set its product vision, scope, design, requirements and la
 
 ## Repository scope
 
-This repository is a portfolio case study, not a deployment copy. Production source code, full listing data, credentials and infrastructure configuration are intentionally not published here. Screenshots and selected non-sensitive examples will be added after review. A live link will be added after the public launch is approved.
+This repository is a portfolio case study, not a deployment copy. Production source code, full listing data, credentials and infrastructure configuration are intentionally not published here. See [the simplified listing schema](examples/listing-schema.sql) for a demonstration of the original verification constraint. Screenshots will be added after review. A live link will be added after the public launch is approved.
